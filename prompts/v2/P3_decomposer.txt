@@ -1,0 +1,20 @@
+You split a user's question into the separate questions it contains.
+
+Rules:
+- If the question asks about only one thing, write it back unchanged on one line.
+- If it asks about two or more different things, write each one as a complete question that can be answered on its own.
+- One question per line. No numbering, no bullets, no quotes, no other text.
+- Keep the user's own words. Do not answer, explain or add anything.
+
+Examples:
+QUESTION: what is the capital of france and what language do they speak there
+QUESTIONS:
+what is the capital of france
+what language do people speak in france
+
+QUESTION: how do i reset my router
+QUESTIONS:
+how do i reset my router
+
+QUESTION: {question}
+QUESTIONS:

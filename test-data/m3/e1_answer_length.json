@@ -1,0 +1,722 @@
+[
+ {
+  "arm": "v2_64",
+  "example_id": "11856",
+  "question": "butcher shop phone number",
+  "output": "The butcher shop's phone number is listed as (510) 889-8690 for Hayward and (507) 662-6281 for Lakefield. Additionally, some more related phone numbers include (510) 845-63",
+  "cut_off": true,
+  "sentences": 1,
+  "words": 26
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11862",
+  "question": "tips how to conserve water",
+  "output": "To conserve water, take shorter showers, replace your showerhead with an ultra-low-flow version, and use the minimum amount of water needed for baths by closing the drain first and filling the tub only one-third full. Additionally, turn off the tap while brushing your teeth, wash your hands without leaving the tap running, and",
+  "cut_off": true,
+  "sentences": 1,
+  "words": 53
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11868",
+  "question": "safely clean your computer screen",
+  "output": "To safely clean your computer screen, first ensure the device is turned off. Next, mix equal parts isopropyl alcohol and distilled water in a spray bottle for a DIY cleaning solution. Shake well before applying to a lint-free cloth. Gently wipe the screen from top to bottom to avoid streaking. Always clean",
+  "cut_off": true,
+  "sentences": 4,
+  "words": 52
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11874",
+  "question": "what is the difference between single cream and double cream",
+  "output": "Single cream in Britain contains between 10% and 12% butterfat, resulting in a thinner consistency compared to half-and-half in the United States. Single cream cannot be whipped into stiff peaks like double cream does due to its lower fat content. Double cream, on the other hand, contains up to",
+  "cut_off": true,
+  "sentences": 2,
+  "words": 49
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11880",
+  "question": "how to soak off gel polish",
+  "output": "To remove Gelish Soak-Off Gel Nail Polish, first soak a cotton ball with acetone remover and apply it to one fingernail. Wrap the finger in foil and press down firmly until the polish comes off. Continue this process for all nails.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 41
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11886",
+  "question": "in word, how do i remove a row",
+  "output": "To remove a row from a table in Microsoft Word 2007, you can use two methods:\n\n1. **Keyboard Shortcut Method**: Select the row, press `Delete`, or use the keyboard shortcut `Ctrl + X` to cut the row and delete it permanently.\n\n2. **Context Menu Method**: Highlight",
+  "cut_off": true,
+  "sentences": 3,
+  "words": 46
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11892",
+  "question": "food rich in potassium magnesium and calcium",
+  "output": "Foods rich in both potassium, magnesium, and calcium include bananas, apricots, prunes, dates, cantaloupe, watermelon, kale, turnip greens, broccoli, brussels sprouts, and spinach. These fruits and vegetables can be consumed daily to meet recommended intake levels for these essential minerals",
+  "cut_off": true,
+  "sentences": 1,
+  "words": 40
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11898",
+  "question": "pros and cons entering workforce or going to graduate school",
+  "output": "Pros of entering the workforce include immediate earning potential and practical experience directly applicable to one's chosen career path. Cons could involve missing out on educational opportunities and potentially lower starting salaries compared to those who attend graduate school.\n\nPros of attending graduate school include expanded knowledge in a specific field, enhanced professional credentials, and the ability to specialize",
+  "cut_off": true,
+  "sentences": 2,
+  "words": 59
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11910",
+  "question": "how to plough a field",
+  "output": "To plow a field, start by finding the center of the field either visually or by marking it with stakes. Align the tractor's wheels along these stakes for a straight plow path. Ensure the plow blade covers both sides evenly and overlaps slightly to maintain even soil coverage. Plow from the center outward, gradually",
+  "cut_off": true,
+  "sentences": 3,
+  "words": 54
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11916",
+  "question": "how to make an egg bake in the oven",
+  "output": "To make an egg bake in the oven, start by breaking an egg into each pot. Then top off with the remaining ham and chives and cover with cheese. Place the pots on a baking sheet and set them in the preheated oven for about 15 minutes until the cheese is melted and crispy. After",
+  "cut_off": true,
+  "sentences": 3,
+  "words": 55
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11922",
+  "question": "weather forecast in long beach",
+  "output": "The Long Beach forecast for April 24 shows temperatures ranging between 70 and 73 degrees Fahrenheit with a sunny outlook and a 53% chance of rain accompanied by 6 mph winds blowing from the south. On April 25, the temperature is expected to be around 68 degrees with",
+  "cut_off": true,
+  "sentences": 1,
+  "words": 48
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11928",
+  "question": "meaning of each types of topology network",
+  "output": "Linear bus topology connects all network nodes through a single combined transmission medium with just two endpoints. Distributed bus topology uses multiple branches off a main transmission medium to connect nodes, requiring more than two endpoints. A star topology links every node directly to a central hub via point-to-point connections. Mesh topology allows messages to traverse various paths",
+  "cut_off": true,
+  "sentences": 3,
+  "words": 58
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11934",
+  "question": "how to make oven sweet potato fries crispy",
+  "output": "To make oven-baked sweet potato fries crispy, preheat your oven to 450 degrees Fahrenheit. Begin by scrubbing and cutting the sweet potatoes into 1/2-inch-thick sticks. In a large bowl, mix them with olive oil, salt, sugar, seasonings, and black pepper. Spread",
+  "cut_off": true,
+  "sentences": 3,
+  "words": 41
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11940",
+  "question": "how to start a paw paw tree from seed",
+  "output": "To start a paw paw tree from seed, first cut open a soft, ripe paw paw fruit to remove the paw paw seeds from the pulp. Rinse the seeds thoroughly under cool tap water and place them in a colander or wire basket. Soak the seeds in sphagnum peat moss for about 9",
+  "cut_off": true,
+  "sentences": 2,
+  "words": 53
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11946",
+  "question": "what is phonogram words",
+  "output": "A phonogram is a letter or group of letters that represents a single sound, syllable, or sequence of sounds. These symbols help in breaking down words into their constituent parts such as onsets and rhymes. For example, in the words \"sunk,\" \"chunk,\" and \"trunk,\" the ending \"-",
+  "cut_off": true,
+  "sentences": 2,
+  "words": 47
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11952",
+  "question": "how to make french fries baked",
+  "output": "To make French fries baked, preheat the oven to 400 degrees Fahrenheit. Cut the potatoes into French fries and line a large cookie sheet with parchment paper. Place the fries on the parchment paper and add oil and seasonings. Toss them to ensure they are evenly coated. Bake until golden brown and crispy",
+  "cut_off": true,
+  "sentences": 4,
+  "words": 53
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11958",
+  "question": "how to cook in oven a prime beef roast",
+  "output": "To prepare a prime beef roast in the oven, start by allowing it to reach room temperature before preheating the oven to 425 degrees Fahrenheit. Line a roasting pan with aluminum foil and unwrap the roast, then coat it with flour mixed with spices like pepper, salt, paprika, onion powder,",
+  "cut_off": true,
+  "sentences": 1,
+  "words": 50
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11964",
+  "question": "how to freeze peaches easy",
+  "output": "To freeze peaches easily, first peel and halve them, removing the pits before slicing into desired chunks. Rinse the peaches briefly after cutting. For preservation, mix 1 tablespoon of lemon juice per 2 cups of water in a solution and submerge the peaches in this mixture for an instant refreshment",
+  "cut_off": true,
+  "sentences": 2,
+  "words": 50
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11970",
+  "question": "how to cook a boston butt pork roast in the oven",
+  "output": "To prepare a Boston Butt pork roast for baking, preheat your oven to 350 degrees Fahrenheit. Begin by sprinkling one side of the roast with two tablespoons of the House Seasoning, ensuring thorough rubbing. Then flip it over and apply the remaining two tablespoons of seasoning. This process should be repeated twice more",
+  "cut_off": true,
+  "sentences": 3,
+  "words": 53
+ },
+ {
+  "arm": "v2_64",
+  "example_id": "11976",
+  "question": "how to prepare beets and beet greens",
+  "output": "To prepare beets, wash them thoroughly, remove their outer skin, and place them in a small baking dish or roasting pan. Drizzle them with 2 tablespoons of coconut oil and bake them in an oven preheated to 350 degrees Fahrenheit for about 45 to 60 minutes until",
+  "cut_off": true,
+  "sentences": 1,
+  "words": 47
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11856",
+  "question": "butcher shop phone number",
+  "output": "The butcher shop's phone number is listed as (510) 889-8690 for Hayward and (507) 662-6281 for Lakefield. Additionally, some more related phone numbers include (510) 845-6328, (502) 348-3668, (972) 423-1848, and (865) 483-9228.",
+  "cut_off": false,
+  "sentences": 2,
+  "words": 33
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11862",
+  "question": "tips how to conserve water",
+  "output": "To conserve water, take shorter showers, replace your showerhead with an ultra-low-flow version, and use the minimum amount of water needed for baths by closing the drain first and filling the tub only one-third full. Additionally, turn off the tap while brushing your teeth, wash your hands without leaving the tap running, and direct downspouts towards shrubs and trees in your garden.",
+  "cut_off": false,
+  "sentences": 2,
+  "words": 62
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11868",
+  "question": "safely clean your computer screen",
+  "output": "To safely clean your computer screen, first ensure the device is turned off. Next, mix equal parts isopropyl alcohol and distilled water in a spray bottle for a DIY cleaning solution. Shake well before applying to a lint-free cloth. Gently wipe the screen from top to bottom to avoid streaking. Always clean the screen while it's off to protect its longevity. Avoid using harsh chemicals like window cleaners or abrasives which could damage the display.",
+  "cut_off": false,
+  "sentences": 6,
+  "words": 75
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11874",
+  "question": "what is the difference between single cream and double cream",
+  "output": "Single cream in Britain contains between 10% and 12% butterfat, resulting in a thinner consistency compared to half-and-half in the United States. Single cream cannot be whipped into stiff peaks like double cream does due to its lower fat content. Double cream, on the other hand, contains up to 48% butterfat and is ideal for whipping because it forms soft and hard peaks easily. When preparing homemade macaroni and cheese, if you prefer a richer flavor, double cream might be preferable as it binds better with the flour, creating a thicker sauce.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 92
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11880",
+  "question": "how to soak off gel polish",
+  "output": "To remove Gelish Soak-Off Gel Nail Polish, first soak a cotton ball with acetone remover and apply it to one fingernail. Wrap the finger in foil and press down firmly until the polish comes off. Continue this process for all nails.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 41
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11886",
+  "question": "in word, how do i remove a row",
+  "output": "To remove a row from a table in Microsoft Word 2007, you can use two methods:\n\n1. **Keyboard Shortcut Method**: Select the row, press `Delete`, or use the keyboard shortcut `Ctrl + X` to cut the row and delete it permanently.\n\n2. **Context Menu Method**: Highlight the row, right-click on it, and choose \"Delete Cells\". From the dropdown menu, select \"Delete Entire Row\" and confirm with `Enter`.",
+  "cut_off": false,
+  "sentences": 5,
+  "words": 67
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11892",
+  "question": "food rich in potassium magnesium and calcium",
+  "output": "Foods rich in both potassium, magnesium, and calcium include bananas, apricots, prunes, dates, cantaloupe, watermelon, kale, turnip greens, broccoli, brussels sprouts, and spinach. These fruits and vegetables can be consumed daily to meet recommended intake levels for these essential minerals.",
+  "cut_off": false,
+  "sentences": 2,
+  "words": 40
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11898",
+  "question": "pros and cons entering workforce or going to graduate school",
+  "output": "Pros of entering the workforce include immediate earning potential and practical experience directly applicable to one's chosen career path. Cons could involve missing out on educational opportunities and potentially lower starting salaries compared to those who attend graduate school.\n\nPros of attending graduate school include expanded knowledge in a specific field, enhanced professional credentials, and the ability to specialize in areas of interest. Cons might include higher costs, longer duration, and the risk of not finding employment immediately after completing the program.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 82
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11910",
+  "question": "how to plough a field",
+  "output": "To plow a field, start by finding the center of the field either visually or by marking it with stakes. Align the tractor's wheels along these stakes for a straight plow path. Ensure the plow blade covers both sides evenly and overlaps slightly to maintain even soil coverage. Plow from the center outward, gradually increasing depth as needed. This method ensures a consistent plowed surface across the entire field.",
+  "cut_off": false,
+  "sentences": 5,
+  "words": 69
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11916",
+  "question": "how to make an egg bake in the oven",
+  "output": "To make an egg bake in the oven, start by breaking an egg into each pot. Then top off with the remaining ham and chives and cover with cheese. Place the pots on a baking sheet and set them in the preheated oven for about 15 minutes until the cheese is melted and crispy. After that, remove the pots from the oven and place them on small plates. Enjoy your homemade egg bake with some bread.",
+  "cut_off": false,
+  "sentences": 5,
+  "words": 76
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11922",
+  "question": "weather forecast in long beach",
+  "output": "The Long Beach forecast for April 24 shows temperatures ranging between 70 and 73 degrees Fahrenheit with a sunny outlook and a 53% chance of rain accompanied by 6 mph winds blowing from the south. On April 25, the temperature is expected to be around 68 degrees with clear skies and a 58% chance of precipitation, also with 7 mph winds coming from the south-southwest direction. For the upcoming week starting from April 20th, the forecast predicts a high of 73 degrees with sunny conditions and a 35% likelihood of rain along with 9 mph winds blowing from the west. Additionally, there's a slight chance of rain on April 21st when the temperature will reach up to 8",
+  "cut_off": true,
+  "sentences": 3,
+  "words": 118
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11928",
+  "question": "meaning of each types of topology network",
+  "output": "Linear bus topology connects all network nodes through a single combined transmission medium with just two endpoints. Distributed bus topology uses multiple branches off a main transmission medium to connect nodes, requiring more than two endpoints. A star topology links every node directly to a central hub via point-to-point connections. Mesh topology allows messages to traverse various paths between sources and destinations, enabling diverse route options compared to other topologies like rings where traffic flows in one direction.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 78
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11934",
+  "question": "how to make oven sweet potato fries crispy",
+  "output": "To make oven-baked sweet potato fries crispy, preheat your oven to 450 degrees Fahrenheit. Begin by scrubbing and cutting the sweet potatoes into 1/2-inch-thick sticks. In a large bowl, mix them with olive oil, salt, sugar, seasonings, and black pepper. Spread these seasoned sweet potato sticks evenly on hot baking sheets lined with aluminum foil. Bake for about 30 minutes, then place the trays under the broiler for an additional 3-5 minutes, flipping halfway through if necessary, until golden brown and crispy. Be cautious as the broiler can easily overcook; keep an eye on them. Allow the fries to cool slightly before serving.",
+  "cut_off": false,
+  "sentences": 7,
+  "words": 103
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11940",
+  "question": "how to start a paw paw tree from seed",
+  "output": "To start a paw paw tree from seed, first cut open a soft, ripe paw paw fruit to remove the paw paw seeds from the pulp. Rinse the seeds thoroughly under cool tap water and place them in a colander or wire basket. Soak the seeds in sphagnum peat moss for about 90 days in a refrigerator set to approximately 30 to 40 degrees Fahrenheit. After soaking, store the seeds in a paper bag away from heat and humidity until late winter, when temperatures drop below freezing. Ensure the seeds receive at least six hours of direct sunlight daily while growing indoors near a window or outdoors in a cold frame or on a lightly shaded porch.",
+  "cut_off": false,
+  "sentences": 5,
+  "words": 117
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11946",
+  "question": "what is phonogram words",
+  "output": "A phonogram is a letter or group of letters that represents a single sound, syllable, or sequence of sounds. These symbols help in breaking down words into their constituent parts such as onsets and rhymes. For example, in the words \"sunk,\" \"chunk,\" and \"trunk,\" the ending \"-unk\" serves as a phonogram representing the sound /\u028c\u014b/. This concept allows educators to categorize words based on shared patterns, facilitating learning and teaching.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 70
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11952",
+  "question": "how to make french fries baked",
+  "output": "To make French fries baked, preheat the oven to 400 degrees Fahrenheit. Cut the potatoes into French fries and line a large cookie sheet with parchment paper. Place the fries on the parchment paper and add oil and seasonings. Toss them to ensure they are evenly coated. Bake until golden brown and crispy, typically for about 40-45 minutes, flipping halfway through cooking time.",
+  "cut_off": false,
+  "sentences": 5,
+  "words": 63
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11958",
+  "question": "how to cook in oven a prime beef roast",
+  "output": "To prepare a prime beef roast in the oven, start by allowing it to reach room temperature before preheating the oven to 425 degrees Fahrenheit. Line a roasting pan with aluminum foil and unwrap the roast, then coat it with flour mixed with spices like pepper, salt, paprika, onion powder, garlic powder, and celery seed. Roast the roast in the preheated oven until it reaches your desired level of doneness, typically around 4 1/2 hours for medium-rare. After cooking, use an oven thermometer to ensure accuracy and adjust the oven temperature if necessary. Finally, place the tray in the oven and roast for 1/2 hour at a high temperature, then reduce the temperature to 225 degrees Fahrenheit and continue roasting until",
+  "cut_off": true,
+  "sentences": 4,
+  "words": 121
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11964",
+  "question": "how to freeze peaches easy",
+  "output": "To freeze peaches easily, first peel and halve them, removing the pits before slicing into desired chunks. Rinse the peaches briefly after cutting. For preservation, mix 1 tablespoon of lemon juice per 2 cups of water in a solution and submerge the peaches in this mixture for an instant refreshment. Once frozen, these peaches retain their freshness and flavor, making them ideal for various uses such as adding to fruit smoothies or topping ice cream.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 75
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11970",
+  "question": "how to cook a boston butt pork roast in the oven",
+  "output": "To prepare a Boston Butt pork roast for baking, preheat your oven to 350 degrees Fahrenheit. Begin by sprinkling one side of the roast with two tablespoons of the House Seasoning, ensuring thorough rubbing. Then flip it over and apply the remaining two tablespoons of seasoning. This process should be repeated twice more, once with seasoned salt and another time with liquid smoke. Next, place the seasoned roast into a large roasting pan along with an onion, some water, and bay leaves. Bake the roast in the preheated oven for approximately 2 1/2 to 3 hours, or until its internal temperature reaches 170 degrees Fahrenheit. After cooling slightly, slice the roasted pork and serve it with your preferred barbecue sauce.",
+  "cut_off": false,
+  "sentences": 7,
+  "words": 120
+ },
+ {
+  "arm": "v2_160",
+  "example_id": "11976",
+  "question": "how to prepare beets and beet greens",
+  "output": "To prepare beets, wash them thoroughly, remove their outer skin, and place them in a small baking dish or roasting pan. Drizzle them with 2 tablespoons of coconut oil and bake them in an oven preheated to 350 degrees Fahrenheit for about 45 to 60 minutes until they become tender. \n\nFor the beet greens, first wash them thoroughly multiple times in deep water. Then, heat a tablespoon of coconut oil in a skillet over medium-low heat. Add minced garlic and onions to the skillet and saut\u00e9 for one minute. Next, tear the beet greens into 2 to 3-inch pieces and add them to the skillet along with the cooked onions. Stir continuously until the greens are wilted and tender. Finally, season the beet greens with",
+  "cut_off": true,
+  "sentences": 7,
+  "words": 125
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11856",
+  "question": "butcher shop phone number",
+  "output": "The butcher shop's phone number is (510) 889-8690 for Hayward. For Lakefield, it's (507) 662-6281. Additionally, some other related butchers include (510) 845-6328, (502) 348-3668, (972) 423-1848, and (865) 483-9228.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 30
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11862",
+  "question": "tips how to conserve water",
+  "output": "To conserve water, take shorter showers, replace your showerhead with an ultra-low-flow version, and use the minimum amount of water needed for baths by closing the drain first and filling the tub only one-third full. Additionally, turn off the tap while brushing your teeth and turning off the tap while washing your hands. Lastly, water lawns in the early morning or later evening in 20-minute intervals, use a broom instead of a hose to clean driveways or sidewalks, bathe pets outdoors in areas needing water, and install a shut-off nozzle on your water hose.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 94
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11868",
+  "question": "safely clean your computer screen",
+  "output": "To safely clean your computer screen, start by adding equal parts isopropyl alcohol and distilled water into a spray bottle. Shake well before use. Ensure the laptop is turned off for optimal visibility during cleaning. Apply the mixture to a lint-free cloth and gently wipe the screen in one direction to avoid streaking. Always clean the screen while it's off to protect its longevity. Avoid touching the screen directly, as this could accelerate wear and potentially damage the display.",
+  "cut_off": false,
+  "sentences": 6,
+  "words": 79
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11874",
+  "question": "what is the difference between single cream and double cream",
+  "output": "Single cream in Britain contains between 10% and 12% butterfat, resulting in a thinner consistency compared to half-and-half in the United States. Single cream cannot be whipped into stiff peaks like double cream does. Double cream, on the other hand, has a much higher butterfat content\u2014up to 48%, which makes it ideal for whipping into soft and hard peaks. When preparing homemade macaroni and cheese, if you prefer a richer flavor, double cream might be preferable due to its higher fat content, though both types can work well depending on personal preference and recipe requirements.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 95
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11880",
+  "question": "how to soak off gel polish",
+  "output": "To soak off Gelish Soak-Off Gel Nail Polish, apply acetone remover to a cotton ball and wrap the affected finger in foil. Squeeze the foil tightly onto the nail until the polish comes loose. Gently push the polish away from the edge of the nail using an orange stick or cuticle pusher. Continue this process for all nails.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 58
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11886",
+  "question": "in word, how do i remove a row",
+  "output": "In Word, to remove a row, you can use two methods: \n1. Select the row, press the Delete key on your keyboard, or use the keyboard shortcut Ctrl+Shift+Del.\n2. Alternatively, highlight the row, right-click it, and choose \"Delete Row\" from the context menu.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 43
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11892",
+  "question": "food rich in potassium magnesium and calcium",
+  "output": "Foods rich in potassium include bananas, apricots, prunes, dates, cantaloupe, watermelon, and strawberries. Additionally, salmon, beans, turkey, and fish are excellent sources of potassium. For calcium, consider eating dark leafy vegetables like kale, turnip greens, broccoli, brussels sprouts, and cabbage, along with canned fish (like salmon) and dairy products such as milk, cheese, and yogurt.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 55
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11898",
+  "question": "pros and cons entering workforce or going to graduate school",
+  "output": "Pros of entering the workforce include immediate earning potential and practical experience directly applicable to one's chosen career path. Cons could involve missing out on educational opportunities and potentially lower starting salaries compared to those who attend graduate school.\n\nGraduate school offers deeper specialized knowledge, networking opportunities within academic circles, and can lead to higher-paying jobs due to increased qualifications upon graduation. However, it requires significant financial investment and sacrifices personal employment opportunities during the program period.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 77
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11910",
+  "question": "how to plough a field",
+  "output": "To plough a field, find its center both front and back, mark it with stakes for reference. Align the tractor's wheels along these stakes and plow straight across, ensuring the first bottom covers the furrow when reaching the top.",
+  "cut_off": false,
+  "sentences": 2,
+  "words": 39
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11916",
+  "question": "how to make an egg bake in the oven",
+  "output": "To make an egg bake in the oven, start by breaking an egg into each pot. Then top it off with the remaining ham and chives, followed by covering with cheese. Place the pots on a baking sheet and set them in the oven for about 15 minutes until the cheese is melted and crispy. After that, remove from the oven and place the pot on a small plate; serve with some bread.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 73
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11922",
+  "question": "weather forecast in long beach",
+  "output": "The Long Beach weather forecast for April 24 shows temperatures ranging between 70 and 73 degrees with a sunny outlook and a 53% chance of rain. Winds are expected to be light, blowing from the south at speeds up to 6 mph. On April 25, the temperature will drop slightly to around 68 degrees, still sunny but with a higher chance of rain at 58%, though wind speed remains moderate at about 7 mph from the south-southwest. For the upcoming week, starting from April 20th, the forecast predicts clear skies with mild temperatures and low humidity levels, including a 35% chance of rain and gentle westward winds.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 107
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11928",
+  "question": "meaning of each types of topology network",
+  "output": "Linear Bus: A linear bus connects all network nodes through a single combined transmission medium with two endpoints. Distributed Bus: These networks use multiple branches off a main transmission medium to connect nodes, requiring more complex connections compared to linear buses. Star Topology: Each device is directly connected to a central hub via a point-to-point link, providing redundancy but making troubleshooting challenging due to its structure.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 66
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11934",
+  "question": "how to make oven sweet potato fries crispy",
+  "output": "Preheat your oven to 450 degrees Fahrenheit. Begin by scrubbing and cutting the sweet potatoes into 1/2-inch sticks. In a large bowl, combine them with olive oil, salt, sugar, seasonings, and black pepper. Spread these sweet potato wedges evenly on hot baking sheets lined with aluminum foil. Bake for 30 minutes, then place the baking sheets under the broiler for an additional 3-5 minutes, ensuring they reach a golden-brown color and crispiness.",
+  "cut_off": false,
+  "sentences": 5,
+  "words": 72
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11940",
+  "question": "how to start a paw paw tree from seed",
+  "output": "To start a paw paw tree from seed, follow these steps:\n\n1. Collect paw paw seeds from ripe fruits.\n2. Soak the seeds in cool tap water for several hours.\n3. Plant the seeds in sphagnum peat moss in a refrigerator set to around 30 to 40 degrees Fahrenheit for about 90 days.",
+  "cut_off": false,
+  "sentences": 6,
+  "words": 53
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11946",
+  "question": "what is phonogram words",
+  "output": "A phonogram is a letter or group of letters that represents a single sound, syllable, or sequence of sounds. These symbols help create numerous words through their association with specific endings like -un, -ack, or -ock. For example, words such as \"sunk,\" \"chunk,\" and \"trunk\" share the ending \"-unk\" which functions as a phonogram within those words.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 57
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11952",
+  "question": "how to make french fries baked",
+  "output": "To make French fries baked, preheat the oven to 400 degrees Fahrenheit. Cut the potatoes into French fries and line a large cookie sheet with parchment paper. Place the fries on the parchment paper and add oil and seasonings for even coating. Toss them to ensure they're evenly coated. Finally, bake until golden brown and crispy, about 40-45 minutes, flipping halfway through.",
+  "cut_off": false,
+  "sentences": 5,
+  "words": 62
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11958",
+  "question": "how to cook in oven a prime beef roast",
+  "output": "To cook a prime beef roast in the oven, start by allowing it to come to room temperature for about 3 hours. Preheat the oven to 425 degrees F (220 degrees C). Line a roasting pan with aluminum foil and unwrap the roast, then coat it with flour mixed with seasonings like pepper, salt, paprika, onion powder, garlic powder, and celery seed. Roast the roast in the preheated oven until it reaches your desired level of doneness, typically around 4 1/2 hours (20 minutes per pound) for medium-rare. After 1/2 hour, reduce the temperature to 225\u00b0F (107\u00b0C) and continue roasting.",
+  "cut_off": false,
+  "sentences": 5,
+  "words": 100
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11964",
+  "question": "how to freeze peaches easy",
+  "output": "To easily freeze peaches, start by blanching or peeling them, cutting them in half, removing the pits, slicing them, and placing them in a bowl. Then, mix 1 tablespoon of lemon juice per 2 cups of water in a solution and submerge the peaches in it for a brief soak before transferring them to an airtight container for freezing.",
+  "cut_off": false,
+  "sentences": 2,
+  "words": 59
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11970",
+  "question": "how to cook a boston butt pork roast in the oven",
+  "output": "Preheat your oven to 350 degrees Fahrenheit. Begin by sprinkling one side of the Boston butt pork roast with two tablespoons of the House Seasoning, ensuring thorough rubbing. Then flip it over and apply the remaining two tablespoons of seasoning. Next, place the seasoned roast in a large roasting pan along with an onion, water, and bay leaves. Bake in the preheated oven for approximately 2 1/2 to 3 hours, or until the internal temperature reaches 170 degrees Fahrenheit. After cooling slightly, slice the meat and serve it with your preferred barbecue sauce.",
+  "cut_off": false,
+  "sentences": 6,
+  "words": 93
+ },
+ {
+  "arm": "v3_160",
+  "example_id": "11976",
+  "question": "how to prepare beets and beet greens",
+  "output": "To prepare beets and their greens, start by preheating the oven to 350 degrees Fahrenheit. Wash the beets thoroughly, removing any dirt from the skin, which should remain intact during cooking. Next, place the beets in a small baking dish or roasting pan and coat them with 2 tablespoons of coconut oil. Cover the dish and bake for approximately 45 to 60 minutes, checking occasionally to ensure they don't overcook. Once done, remove the beets from the oven and let them cool slightly before slicing them open to reveal the green tops inside. These can then be washed thoroughly as well. Heat the remaining coconut oil in a skillet over medium-low heat and add garlic and onion for about one minute. Stir in the beet greens, allowing them",
+  "cut_off": true,
+  "sentences": 7,
+  "words": 128
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11856",
+  "question": "butcher shop phone number",
+  "output": "The butcher shop's phone number is (510) 889-8690 for Hayward. For Lakefield, it's (507) 662-6281. Additionally, some other related butchers include (510) 845-6328, (502) 348-3668, (972) 423-1848, and (865) 483-9228.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 30
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11862",
+  "question": "tips how to conserve water",
+  "output": "To conserve water, take shorter showers, replace your showerhead with an ultra-low-flow version, and use the minimum amount of water needed for baths by closing the drain first and filling the tub only one-third full. Additionally, turn off the tap while brushing your teeth and turning off the tap while washing your hands. Lastly, water lawns in the early morning or later evening in 20-minute intervals, use a broom instead of a hose to clean driveways or sidewalks, bathe pets outdoors in areas needing water, and install a shut-off nozzle on your water hose.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 94
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11868",
+  "question": "safely clean your computer screen",
+  "output": "To safely clean your computer screen, start by adding equal parts isopropyl alcohol and distilled water into a spray bottle. Shake well before use. Ensure the laptop is turned off for optimal visibility during cleaning.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 35
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11874",
+  "question": "what is the difference between single cream and double cream",
+  "output": "Single cream in Britain contains between 10% and 12% butterfat, resulting in a thinner consistency compared to half-and-half in the United States. Single cream cannot be whipped into stiff peaks like double cream does. Double cream, on the other hand, has a much higher butterfat content\u2014up to 48%, which makes it ideal for whipping into soft and hard peaks.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 59
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11880",
+  "question": "how to soak off gel polish",
+  "output": "To soak off Gelish Soak-Off Gel Nail Polish, apply acetone remover to a cotton ball and wrap the affected finger in foil. Squeeze the foil tightly onto the nail until the polish comes loose. Gently push the polish away from the edge of the nail using an orange stick or cuticle pusher.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 52
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11886",
+  "question": "in word, how do i remove a row",
+  "output": "In Word, to remove a row, you can use two methods: 1. Select the row, press the Delete key on your keyboard, or use the keyboard shortcut Ctrl+Shift+Del. 2. Alternatively, highlight the row, right-click it, and choose \"Delete Row\" from the context menu.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 43
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11892",
+  "question": "food rich in potassium magnesium and calcium",
+  "output": "Foods rich in potassium include bananas, apricots, prunes, dates, cantaloupe, watermelon, and strawberries. Additionally, salmon, beans, turkey, and fish are excellent sources of potassium. For calcium, consider eating dark leafy vegetables like kale, turnip greens, broccoli, brussels sprouts, and cabbage, along with canned fish (like salmon) and dairy products such as milk, cheese, and yogurt.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 55
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11898",
+  "question": "pros and cons entering workforce or going to graduate school",
+  "output": "Pros of entering the workforce include immediate earning potential and practical experience directly applicable to one's chosen career path. Cons could involve missing out on educational opportunities and potentially lower starting salaries compared to those who attend graduate school. Graduate school offers deeper specialized knowledge, networking opportunities within academic circles, and can lead to higher-paying jobs due to increased qualifications upon graduation.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 62
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11910",
+  "question": "how to plough a field",
+  "output": "To plough a field, find its center both front and back, mark it with stakes for reference. Align the tractor's wheels along these stakes and plow straight across, ensuring the first bottom covers the furrow when reaching the top.",
+  "cut_off": false,
+  "sentences": 2,
+  "words": 39
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11916",
+  "question": "how to make an egg bake in the oven",
+  "output": "To make an egg bake in the oven, start by breaking an egg into each pot. Then top it off with the remaining ham and chives, followed by covering with cheese. Place the pots on a baking sheet and set them in the oven for about 15 minutes until the cheese is melted and crispy.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 55
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11922",
+  "question": "weather forecast in long beach",
+  "output": "The Long Beach weather forecast for April 24 shows temperatures ranging between 70 and 73 degrees with a sunny outlook and a 53% chance of rain. Winds are expected to be light, blowing from the south at speeds up to 6 mph. On April 25, the temperature will drop slightly to around 68 degrees, still sunny but with a higher chance of rain at 58%, though wind speed remains moderate at about 7 mph from the south-southwest.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 77
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11928",
+  "question": "meaning of each types of topology network",
+  "output": "Linear Bus: A linear bus connects all network nodes through a single combined transmission medium with two endpoints. Distributed Bus: These networks use multiple branches off a main transmission medium to connect nodes, requiring more complex connections compared to linear buses. Star Topology: Each device is directly connected to a central hub via a point-to-point link, providing redundancy but making troubleshooting challenging due to its structure.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 66
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11934",
+  "question": "how to make oven sweet potato fries crispy",
+  "output": "Preheat your oven to 450 degrees Fahrenheit. Begin by scrubbing and cutting the sweet potatoes into 1/2-inch sticks. In a large bowl, combine them with olive oil, salt, sugar, seasonings, and black pepper.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 33
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11940",
+  "question": "how to start a paw paw tree from seed",
+  "output": "To start a paw paw tree from seed, follow these steps: 1. Collect paw paw seeds from ripe fruits. 2. Soak the seeds in cool tap water for several hours.",
+  "cut_off": false,
+  "sentences": 4,
+  "words": 30
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11946",
+  "question": "what is phonogram words",
+  "output": "A phonogram is a letter or group of letters that represents a single sound, syllable, or sequence of sounds. These symbols help create numerous words through their association with specific endings like -un, -ack, or -ock. For example, words such as \"sunk,\" \"chunk,\" and \"trunk\" share the ending \"-unk\" which functions as a phonogram within those words.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 57
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11952",
+  "question": "how to make french fries baked",
+  "output": "To make French fries baked, preheat the oven to 400 degrees Fahrenheit. Cut the potatoes into French fries and line a large cookie sheet with parchment paper. Place the fries on the parchment paper and add oil and seasonings for even coating.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 42
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11958",
+  "question": "how to cook in oven a prime beef roast",
+  "output": "To cook a prime beef roast in the oven, start by allowing it to come to room temperature for about 3 hours. Preheat the oven to 425 degrees F (220 degrees C). Line a roasting pan with aluminum foil and unwrap the roast, then coat it with flour mixed with seasonings like pepper, salt, paprika, onion powder, garlic powder, and celery seed.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 62
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11964",
+  "question": "how to freeze peaches easy",
+  "output": "To easily freeze peaches, start by blanching or peeling them, cutting them in half, removing the pits, slicing them, and placing them in a bowl. Then, mix 1 tablespoon of lemon juice per 2 cups of water in a solution and submerge the peaches in it for a brief soak before transferring them to an airtight container for freezing.",
+  "cut_off": false,
+  "sentences": 2,
+  "words": 59
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11970",
+  "question": "how to cook a boston butt pork roast in the oven",
+  "output": "Preheat your oven to 350 degrees Fahrenheit. Begin by sprinkling one side of the Boston butt pork roast with two tablespoons of the House Seasoning, ensuring thorough rubbing. Then flip it over and apply the remaining two tablespoons of seasoning.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 40
+ },
+ {
+  "arm": "v3_160_trim",
+  "example_id": "11976",
+  "question": "how to prepare beets and beet greens",
+  "output": "To prepare beets and their greens, start by preheating the oven to 350 degrees Fahrenheit. Wash the beets thoroughly, removing any dirt from the skin, which should remain intact during cooking. Next, place the beets in a small baking dish or roasting pan and coat them with 2 tablespoons of coconut oil.",
+  "cut_off": false,
+  "sentences": 3,
+  "words": 52
+ }
+]

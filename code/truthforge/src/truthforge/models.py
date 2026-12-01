@@ -31,7 +31,7 @@ class EchoGenerator:
 
     name = "echo"
 
-    def __call__(self, prompt: str) -> str:
+    def __call__(self, prompt: str, max_new_tokens: Optional[int] = None) -> str:
         marker = "SENTENCE TO CORRECT:"
         if marker in prompt:
             tail = prompt.split(marker, 1)[1]
@@ -104,7 +104,10 @@ class LocalHFGenerator:
         self._model.eval()
         self.device = device
 
-    def __call__(self, prompt: str) -> str:
+    def __call__(self, prompt: str, max_new_tokens: Optional[int] = None) -> str:
+        """Generate a reply. `max_new_tokens` overrides the config for this
+        call only, so the answer generator (P1) can be given more room than
+        the one-sentence corrector (P2) while both share one loaded model."""
         self._ensure_loaded()
         import torch  # type: ignore
 
@@ -118,7 +121,7 @@ class LocalHFGenerator:
         with torch.no_grad():
             out = self._model.generate(
                 **enc,
-                max_new_tokens=c.max_new_tokens,
+                max_new_tokens=max_new_tokens or c.max_new_tokens,
                 do_sample=c.temperature > 0,
                 temperature=c.temperature if c.temperature > 0 else None,
                 pad_token_id=self._tokenizer.eos_token_id,

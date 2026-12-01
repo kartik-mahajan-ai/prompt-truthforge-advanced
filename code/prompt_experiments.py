@@ -6,7 +6,7 @@ records what each version actually produced:
   P2 corrector  v1 -> v2 -> v3 (final)   on 40 flagged claims (RAGTruth train)
   P1 generator  v1 -> v2 (final)         on 20 questions (RAGTruth train)
 
-    python "Milestone 2/code/prompt_experiments.py"
+    python code/prompt_experiments.py
 
 Outputs: test-data/prompt_runs/*.json (every raw model output) and
 test-data/prompt_runs/summary.json (the numbers in the iteration log).
@@ -22,7 +22,7 @@ import sys
 import time
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parents[1]           # Milestone 2/
+HERE = Path(__file__).resolve().parents[1]           # project root
 REPO = HERE / "code" / "truthforge"                  # this folder's copy of TruthForge
 sys.path.insert(0, str(REPO / "src"))
 

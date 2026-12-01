@@ -1,0 +1,24 @@
+{
+  "temperature": 1.1328222255403182,
+  "bias": 0.9231148332452447,
+  "fitted_on": 1941,
+  "nll_before": 0.2729340183286681,
+  "nll_after": 0.24487292943694267,
+  "ece_before": 0.07066620768866914,
+  "ece_after": 0.004384330636817703,
+  "detector": "minicheck",
+  "dataset": "ragtruth:train:QA",
+  "n_claims_total": 2772,
+  "synthetic": false,
+  "threshold": {
+    "threshold": 0.8764,
+    "score": 0.760406943878423,
+    "objective": "balanced_accuracy",
+    "precision": 0.2352,
+    "recall": 0.7616,
+    "specificity": 0.7592,
+    "flag_rate": 0.287,
+    "n_fitted_on": 1941,
+    "base_rate_unsupported": 0.0886
+  }
+}

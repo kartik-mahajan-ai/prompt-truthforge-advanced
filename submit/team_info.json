@@ -1,5 +1,5 @@
 {
- "_note": "Fill every [TO FILL] value, then run: python \"Milestone 2/code/build_m2_docs.py\" (it rebuilds the PDFs, README and form answers).",
+ "_note": "Fill every [TO FILL] value, then run: python code/build_m3_docs.py && python code/build_m3_slides.py && powershell -File code/export_pdfs.ps1",
  "team_id": "PE-B01-34",
  "team_name": "TruthForge",
  "project_title": "TruthForge: Verified Answers from Your Documents",
@@ -12,7 +12,10 @@
    "role": "Team leader",
    "tasks": "Designed the 8-step pipeline; wrote P1 Generator and P2 Corrector and their versions v1-v3; built the Colab prototype and the web app Ask tab; wrote the Milestone 2 report",
    "evidence": "prompts/v1-v3, prompts/final/; code/prompt_experiments.py; code/TruthForge_Demo.ipynb; PDF Sections 2-3",
-   "percent": "60"
+   "percent": "60",
+   "m3_tasks": "Designed the pipeline; wrote and iterated all prompts (P1 v1-v3, P2 v1-v3, P3 v1-v2); added the two-verifier check; ran the prompt experiments; built the Colab prototype and the web app",
+   "m3_evidence": "prompts/; code/prompt_experiments.py, m3_experiments.py; truthforge/decompose.py, detect/agreement.py",
+   "m3_percent": "60"
   },
   {
    "name": "Aaditya Goel",
@@ -20,13 +23,18 @@
    "role": "Testing and documentation",
    "tasks": "Built and ran the 12-input test table (normal, edge, invalid) and recorded verdicts and screenshots; made the 5 diagrams; prepared the research abstract and reel script",
    "evidence": "test-data/results.csv, verdicts.json, outputs/; code/run_tests.py, make_diagrams.py; docs/diagrams/; PDF Sections 4 and 6",
-   "percent": "40"
+   "percent": "40",
+   "m3_tasks": "Built and ran the 12-input test table and the Milestone 2 vs 3 comparison; judged the verdicts; took screenshots; made the diagrams and charts; prepared the abstract, reel script, final report and slides",
+   "m3_evidence": "code/run_tests.py, run_tests_m3.py; test-data/verdicts.json, m3/; docs/diagrams, charts, screenshots; submit/",
+   "m3_percent": "40"
   }
  ],
- "prototype_link": "[TO FILL: Colab link to code/TruthForge_Demo.ipynb, shared as 'Anyone with the link']",
+ "prototype_link": "https://colab.research.google.com/github/kartik-mahajan-ai/prompt-truthforge-advanced/blob/main/code/TruthForge_Demo.ipynb",
  "repository_link": "https://github.com/kartik-mahajan-ai/prompt-truthforge-advanced",
  "reel_link": "[TO FILL: Drive or unlisted YouTube link]",
  "reel_seconds": "[TO FILL: exact length, 90-150]",
  "changes_since_m1": "[TO FILL: 3-5 lines on what changed since Milestone 1 (for Sections 2 and 5)]",
- "project_type": "App with code"
+ "project_type": "App with code",
+ "youtube_link": "https://youtu.be/c-Qg6TPPQ58",
+ "linkedin_link": ""
 }

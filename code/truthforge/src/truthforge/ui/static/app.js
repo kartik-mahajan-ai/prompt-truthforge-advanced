@@ -851,7 +851,7 @@
       renderDocs(d);
       if (!$("ask-detector").options.length) {
         const s = await api("/api/status");
-        fillSelect($("ask-detector"), s.available_detectors, "nli");
+        fillSelect($("ask-detector"), s.available_detectors, "nli_and_minicheck");
       }
     } catch (e) { $("doc-list").innerHTML = errorBox(e); }
   }
@@ -981,7 +981,7 @@
                : `The model drafted an answer, but every sentence failed verification against
                   your documents, so all of them were removed. Refusing is the correct outcome
                   here &mdash; the alternative is a confident answer from the model's own memory.`}</p>`
-        : `<div class="answer-box">${esc(d.answer)}</div>`}
+        : `<div class="answer-box" style="white-space:pre-line">${esc(d.answer)}</div>`}
       <div class="stat-row" style="margin-top:12px;">
         <div class="stat"><div class="k">sentences kept</div>
           <div class="v">${d.n_claims - d.n_dropped}<span class="u">of ${d.n_claims}</span></div></div>

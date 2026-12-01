@@ -1,6 +1,6 @@
 """Run the Milestone 2 test table through TruthForge's real "Ask your documents" feature.
 
-    python "Milestone 2/code/run_tests.py"
+    python code/run_tests.py
 
 Documents: the 84-passage open corpus from the IMD evaluation (RAGTruth QA test
 passages; the sources of the unanswerable questions are held out). Every test
@@ -89,7 +89,9 @@ def main() -> int:
     rows = []
     for tid, q, kind, expected in cases(ans, una):
         try:
-            d = api.ask({}, {"question": q})
+            # Milestone 2 settings, pinned (the Ask defaults changed in Milestone 3)
+            d = api.ask({}, {"question": q, "answer_prompt": "v2", "answer_max_new_tokens": 0,
+                             "answer_max_sentences": 0, "detector": "nli", "decompose": False})
             actual = ("NOT ENOUGH EVIDENCE: " + (d.get("message") or "")) if d["insufficient_evidence"] else d["answer"]
             rec = {"test": tid, "type": kind, "question": q, "expected": expected, "response": d}
         except Exception as e:  # the app shows this message to the user

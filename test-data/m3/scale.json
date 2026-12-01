@@ -1,0 +1,40 @@
+{
+ "n_answerable": 13,
+ "n_unanswerable": 22,
+ "m2": {
+  "answerable_answered": 12,
+  "answerable_refused": 1,
+  "unanswerable_refused": 18,
+  "unanswerable_refused_by_gate": 18,
+  "answers_cut_off": 9,
+  "sentences_checked": 52,
+  "sentences_removed": 6,
+  "mean_seconds": 1.36
+ },
+ "m3": {
+  "answerable_answered": 12,
+  "answerable_refused": 1,
+  "unanswerable_refused": 18,
+  "unanswerable_refused_by_gate": 18,
+  "answers_cut_off": 0,
+  "sentences_checked": 48,
+  "sentences_removed": 6,
+  "mean_seconds": 1.91
+ },
+ "settings": {
+  "m2": {
+   "answer_prompt": "v2",
+   "answer_max_new_tokens": 0,
+   "answer_max_sentences": 0,
+   "detector": "nli",
+   "decompose": false
+  },
+  "m3": {
+   "answer_prompt": "v3",
+   "answer_max_new_tokens": 160,
+   "answer_max_sentences": 3,
+   "detector": "nli_and_minicheck",
+   "decompose": true
+  }
+ }
+}

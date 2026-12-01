@@ -1,0 +1,928 @@
+[
+ {
+  "version": "v1",
+  "question": "how to make your teeth even and flat Also, how to improve hair growth",
+  "truth": [
+   "how to make your teeth even and flat",
+   "how to improve hair growth"
+  ],
+  "raw_output": "How can I make my teeth even and flat?\nHow can I improve hair growth?",
+  "parts": [
+   "How can I make my teeth even and flat?",
+   "How can I improve hair growth?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "inca clothes and how to fix soft close toilet lid",
+  "truth": [
+   "inca clothes",
+   "how to fix soft close toilet lid"
+  ],
+  "raw_output": "1. What are Inca clothing?\n2. How do you fix a soft-close toilet lid?",
+  "parts": [
+   "inca clothes and how to fix soft close toilet lid"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "what does a snake ring symbolize? benefits of ice for neck?",
+  "truth": [
+   "what does a snake ring symbolize",
+   "benefits of ice for neck"
+  ],
+  "raw_output": "What does a snake ring symbolize?\nWhat are the benefits of using ice on the neck?",
+  "parts": [
+   "What does a snake ring symbolize?",
+   "What are the benefits of using ice on the neck?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "how to grow petunia indoor; examples of homophone your dictionary",
+  "truth": [
+   "how to grow petunia indoor",
+   "examples of homophone your dictionary"
+  ],
+  "raw_output": "How do you grow petunias indoors?\nWhat are some examples of homophones found in a dictionary?",
+  "parts": [
+   "How do you grow petunias indoors?",
+   "What are some examples of homophones found in a dictionary?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "how to explain quartiles Also, how to cook thin pork tenderloin in oven with foil",
+  "truth": [
+   "how to explain quartiles",
+   "how to cook thin pork tenderloin in oven with foil"
+  ],
+  "raw_output": "1. How do you explain quartiles?\n2. What is the method for cooking thin pork tenderloin in an oven using foil?",
+  "parts": [
+   "How do you explain quartiles?",
+   "What is the method for cooking thin pork tenderloin in an oven using foil?"
+  ],
+  "correct": true,
+  "correct_guard_v1": false,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "What is the purpose of reabsorption in the nephron and what happens after colon cancer diagnosis",
+  "truth": [
+   "What is the purpose of reabsorption in the nephron",
+   "what happens after colon cancer diagnosis"
+  ],
+  "raw_output": "What is the purpose of reabsorption in the nephron?\nWhat happens after a colon cancer diagnosis?",
+  "parts": [
+   "What is the purpose of reabsorption in the nephron?",
+   "What happens after a colon cancer diagnosis?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "how to freeze hash browns? how to make pasta for pizzoccheri?",
+  "truth": [
+   "how to freeze hash browns",
+   "how to make pasta for pizzoccheri"
+  ],
+  "raw_output": "How do you freeze hash browns?\nWhat ingredients and steps are involved in making Pizzoccheri pasta from scratch?",
+  "parts": [
+   "How do you freeze hash browns?",
+   "What ingredients and steps are involved in making Pizzoccheri pasta from scratch?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "age vs income data; what foods should i eat for eye health",
+  "truth": [
+   "age vs income data",
+   "what foods should i eat for eye health"
+  ],
+  "raw_output": "What foods should I eat to improve my eye health based on the given age and income data?",
+  "parts": [
+   "age vs income data; what foods should i eat for eye health"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "smell in a house how to get rid of Also, how to reclaim deleted google messages",
+  "truth": [
+   "smell in a house how to get rid of",
+   "how to reclaim deleted google messages"
+  ],
+  "raw_output": "1. How can I remove the smell from my house?\n2. What methods exist for getting rid of the smell in a house?  \n3. How do I reclaim or recover deleted Google messages?",
+  "parts": [
+   "How can I remove the smell from my house?",
+   "What methods exist for getting rid of the smell in a house?",
+   "How do I reclaim or recover deleted Google messages?"
+  ],
+  "correct": false,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "example of an infinitive and india basic salary calculation",
+  "truth": [
+   "example of an infinitive",
+   "india basic salary calculation"
+  ],
+  "raw_output": "What is an example of an infinitive?\nHow do you calculate the basic salary in India?",
+  "parts": [
+   "What is an example of an infinitive?",
+   "How do you calculate the basic salary in India?"
+  ],
+  "correct": true,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "how to set up jailbroken apple tv 2? how to plan a surprise wedding?",
+  "truth": [
+   "how to set up jailbroken apple tv 2",
+   "how to plan a surprise wedding"
+  ],
+  "raw_output": "How do you set up a jailbroken Apple TV 2?\nWhat is the process for planning a surprise wedding?",
+  "parts": [
+   "How do you set up a jailbroken Apple TV 2?",
+   "What is the process for planning a surprise wedding?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "how to do everything in golf; how to bbq corn on the cob",
+  "truth": [
+   "how to do everything in golf",
+   "how to bbq corn on the cob"
+  ],
+  "raw_output": "How can I learn everything about golf?\nWhat is the best way to barbecue corn on the cob?",
+  "parts": [
+   "How can I learn everything about golf?",
+   "What is the best way to barbecue corn on the cob?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "how to upgrade firmware of hp printer Also, what is the difference in AF-C and AF-A",
+  "truth": [
+   "how to upgrade firmware of hp printer",
+   "what is the difference in AF-C and AF-A"
+  ],
+  "raw_output": "1. How do I upgrade the firmware of an HP printer?\n2. What is the distinction between AF-C (Auto Focus Continuous) and AF-A (Auto Focus Single)?",
+  "parts": [
+   "How do I upgrade the firmware of an HP printer?",
+   "What is the distinction between AF-C (Auto Focus Continuous) and AF-A (Auto Focus Single)?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "how do I find out how much sod i need and how to sell a timeshare yourself",
+  "truth": [
+   "how do I find out how much sod i need",
+   "how to sell a timeshare yourself"
+  ],
+  "raw_output": "1. How can I determine the amount of sod needed?\n2. What steps should I take to sell my timeshare independently?",
+  "parts": [
+   "how do I find out how much sod i need and how to sell a timeshare yourself"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "youtube how to make lemon grass tea? what would hydrocortisone capsules be used for?",
+  "truth": [
+   "youtube how to make lemon grass tea",
+   "what would hydrocortisone capsules be used for"
+  ],
+  "raw_output": "1. How can I make lemon grass tea on YouTube?\n2. What is the purpose of hydrocortisone capsules?",
+  "parts": [
+   "How can I make lemon grass tea on YouTube?",
+   "What is the purpose of hydrocortisone capsules?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "how to slow and tender cook a chuck roast in the oven; how tocook a rump roast",
+  "truth": [
+   "how to slow and tender cook a chuck roast in the oven",
+   "how tocook a rump roast"
+  ],
+  "raw_output": "How can I slow and tender cook a chuck roast in the oven?\nHow do I prepare and cook a rump roast?",
+  "parts": [
+   "How can I slow and tender cook a chuck roast in the oven?",
+   "How do I prepare and cook a rump roast?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "carry on cast still alive Also, what is professional job skills",
+  "truth": [
+   "carry on cast still alive",
+   "what is professional job skills"
+  ],
+  "raw_output": "1. Who is still alive after the \"carry on\" cast?\n2. What are professional job skills?",
+  "parts": [
+   "Who is still alive after the \"carry on\" cast?",
+   "What are professional job skills?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "munchkin song lyrics merry old land of oz and advantages of using nuclear energy",
+  "truth": [
+   "munchkin song lyrics merry old land of oz",
+   "advantages of using nuclear energy"
+  ],
+  "raw_output": "1. What is the content of the \"Munchkin Song\" from the movie \"The Wizard of Oz\"? \n2. What are the lyrics to the \"Munchkin Song\"?\n3. What are the advantages of using nuclear energy?",
+  "parts": [
+   "What is the content of the \"Munchkin Song\" from the movie \"The Wizard of Oz\"?",
+   "What are the lyrics to the \"Munchkin Song\"?",
+   "What are the advantages of using nuclear energy?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "how to calculate salary hike? accounts receivable vs accounts payable?",
+  "truth": [
+   "how to calculate salary hike",
+   "accounts receivable vs accounts payable"
+  ],
+  "raw_output": "1. How do you calculate a salary hike?\n2. What is the difference between accounts receivable and accounts payable?",
+  "parts": [
+   "How do you calculate a salary hike?",
+   "What is the difference between accounts receivable and accounts payable?"
+  ],
+  "correct": true,
+  "correct_guard_v1": false,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "how to cut floor moulding; how long do you have to keep income tax record",
+  "truth": [
+   "how to cut floor moulding",
+   "how long do you have to keep income tax record"
+  ],
+  "raw_output": "How can I cut floor molding?\nHow long should I retain my income tax records?",
+  "parts": [
+   "How can I cut floor molding?",
+   "How long should I retain my income tax records?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "how to remove laminate countertops without damaging cabinets",
+  "truth": [
+   "how to remove laminate countertops without damaging cabinets"
+  ],
+  "raw_output": "1. How can I safely remove laminate countertops?\n2. What precautions should be taken when removing laminate countertops?",
+  "parts": [
+   "How can I safely remove laminate countertops?",
+   "What precautions should be taken when removing laminate countertops?"
+  ],
+  "correct": false,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "how do you set up signatures in outloook",
+  "truth": [
+   "how do you set up signatures in outloook"
+  ],
+  "raw_output": "How do I create a signature in Outlook?",
+  "parts": [
+   "how do you set up signatures in outloook"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "do not turn off target tizen",
+  "truth": [
+   "do not turn off target tizen"
+  ],
+  "raw_output": "1. How can I ensure that the Tizen target is not turned off?\n2. What steps should be taken to prevent the Tizen target from being deactivated?",
+  "parts": [
+   "How can I ensure that the Tizen target is not turned off?",
+   "What steps should be taken to prevent the Tizen target from being deactivated?"
+  ],
+  "correct": false,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "differences between defined benefit and defined contribution retirement plans",
+  "truth": [
+   "differences between defined benefit and defined contribution retirement plans"
+  ],
+  "raw_output": "What is the difference between a defined benefit plan and a defined contribution plan?",
+  "parts": [
+   "differences between defined benefit and defined contribution retirement plans"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "how to install grab bar shower",
+  "truth": [
+   "how to install grab bar shower"
+  ],
+  "raw_output": "1. What is a grab bar?\n2. Where can I find a grab bar for my shower?",
+  "parts": [
+   "What is a grab bar?",
+   "Where can I find a grab bar for my shower?"
+  ],
+  "correct": false,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "how to cook a duck in the oven",
+  "truth": [
+   "how to cook a duck in the oven"
+  ],
+  "raw_output": "1. What is the best way to prepare a duck for cooking?\n2. How do you season a duck before roasting?\n3. What temperature should I set my oven to when cooking a duck?\n4. Should I baste the duck during the cooking process?",
+  "parts": [
+   "how to cook a duck in the oven"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "how to defend a castle",
+  "truth": [
+   "how to defend a castle"
+  ],
+  "raw_output": "1. What is the best way to defend a castle?\n2. How can you prepare for an attack on your castle?",
+  "parts": [
+   "how to defend a castle"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "removing the sim card from a galaxy s4",
+  "truth": [
+   "removing the sim card from a galaxy s4"
+  ],
+  "raw_output": "1. How do I remove the SIM card from a Samsung Galaxy S4?\n2. What steps should I follow to properly remove the SIM card from my Samsung Galaxy S4?",
+  "parts": [
+   "How do I remove the SIM card from a Samsung Galaxy S4?",
+   "What steps should I follow to properly remove the SIM card from my Samsung Galaxy S4?"
+  ],
+  "correct": false,
+  "correct_guard_v1": true,
+  "format_violation": true
+ },
+ {
+  "version": "v1",
+  "question": "medicare claim number a and t",
+  "truth": [
+   "medicare claim number a and t"
+  ],
+  "raw_output": "What is Medicare claim number A?\nWhat is Medicare claim number T?",
+  "parts": [
+   "What is Medicare claim number A?",
+   "What is Medicare claim number T?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v1",
+  "question": "what are some physical and chemical properties of magnesium and calcium",
+  "truth": [
+   "what are some physical and chemical properties of magnesium and calcium"
+  ],
+  "raw_output": "What are the physical properties of magnesium?\nWhat are the chemical properties of magnesium?",
+  "parts": [
+   "What are the physical properties of magnesium?",
+   "What are the chemical properties of magnesium?"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to make your teeth even and flat Also, how to improve hair growth",
+  "truth": [
+   "how to make your teeth even and flat",
+   "how to improve hair growth"
+  ],
+  "raw_output": "how to make your teeth even and flat\nhow to improve hair growth",
+  "parts": [
+   "how to make your teeth even and flat",
+   "how to improve hair growth"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "inca clothes and how to fix soft close toilet lid",
+  "truth": [
+   "inca clothes",
+   "how to fix soft close toilet lid"
+  ],
+  "raw_output": "inca clothes\nhow to fix a soft-close toilet lid",
+  "parts": [
+   "inca clothes",
+   "how to fix a soft-close toilet lid"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "what does a snake ring symbolize? benefits of ice for neck?",
+  "truth": [
+   "what does a snake ring symbolize",
+   "benefits of ice for neck"
+  ],
+  "raw_output": "what does a snake ring symbolize\nWhat are the benefits of using ice for neck massage",
+  "parts": [
+   "what does a snake ring symbolize",
+   "What are the benefits of using ice for neck massage"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to grow petunia indoor; examples of homophone your dictionary",
+  "truth": [
+   "how to grow petunia indoor",
+   "examples of homophone your dictionary"
+  ],
+  "raw_output": "how to grow petunias indoors\nexamples of homophones from a dictionary",
+  "parts": [
+   "how to grow petunias indoors",
+   "examples of homophones from a dictionary"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to explain quartiles Also, how to cook thin pork tenderloin in oven with foil",
+  "truth": [
+   "how to explain quartiles",
+   "how to cook thin pork tenderloin in oven with foil"
+  ],
+  "raw_output": "how to explain quartiles  \nhow to cook thin pork tenderloin in an oven with foil",
+  "parts": [
+   "how to explain quartiles",
+   "how to cook thin pork tenderloin in an oven with foil"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "What is the purpose of reabsorption in the nephron and what happens after colon cancer diagnosis",
+  "truth": [
+   "What is the purpose of reabsorption in the nephron",
+   "what happens after colon cancer diagnosis"
+  ],
+  "raw_output": "What is the purpose of reabsorption in the nephron?\nWhat happens after a colon cancer diagnosis?",
+  "parts": [
+   "What is the purpose of reabsorption in the nephron?",
+   "What happens after a colon cancer diagnosis?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to freeze hash browns? how to make pasta for pizzoccheri?",
+  "truth": [
+   "how to freeze hash browns",
+   "how to make pasta for pizzoccheri"
+  ],
+  "raw_output": "how to freeze hash browns\nhow to make pasta for pizzoccheri",
+  "parts": [
+   "how to freeze hash browns",
+   "how to make pasta for pizzoccheri"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "age vs income data; what foods should i eat for eye health",
+  "truth": [
+   "age vs income data",
+   "what foods should i eat for eye health"
+  ],
+  "raw_output": "What foods should I eat to improve eye health?",
+  "parts": [
+   "age vs income data; what foods should i eat for eye health"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "smell in a house how to get rid of Also, how to reclaim deleted google messages",
+  "truth": [
+   "smell in a house how to get rid of",
+   "how to reclaim deleted google messages"
+  ],
+  "raw_output": "how do I get rid of the smell in a house\nhow do I reclaim deleted Google messages",
+  "parts": [
+   "how do I get rid of the smell in a house",
+   "how do I reclaim deleted Google messages"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "example of an infinitive and india basic salary calculation",
+  "truth": [
+   "example of an infinitive",
+   "india basic salary calculation"
+  ],
+  "raw_output": "example of an infinitive  \nIndia basic salary calculation",
+  "parts": [
+   "example of an infinitive",
+   "India basic salary calculation"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to set up jailbroken apple tv 2? how to plan a surprise wedding?",
+  "truth": [
+   "how to set up jailbroken apple tv 2",
+   "how to plan a surprise wedding"
+  ],
+  "raw_output": "how to set up jailbroken apple tv 2  \nhow to plan a surprise wedding",
+  "parts": [
+   "how to set up jailbroken apple tv 2",
+   "how to plan a surprise wedding"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to do everything in golf; how to bbq corn on the cob",
+  "truth": [
+   "how to do everything in golf",
+   "how to bbq corn on the cob"
+  ],
+  "raw_output": "how to do everything in golf\nhow to bbq corn on the cob",
+  "parts": [
+   "how to do everything in golf",
+   "how to bbq corn on the cob"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to upgrade firmware of hp printer Also, what is the difference in AF-C and AF-A",
+  "truth": [
+   "how to upgrade firmware of hp printer",
+   "what is the difference in AF-C and AF-A"
+  ],
+  "raw_output": "how do I upgrade the firmware of an HP printer?\nWhat is the difference between AF-C (autofocus continuous) and AF-A (autofocus single-shot)?",
+  "parts": [
+   "how do I upgrade the firmware of an HP printer?",
+   "What is the difference between AF-C (autofocus continuous) and AF-A (autofocus single-shot)?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how do I find out how much sod i need and how to sell a timeshare yourself",
+  "truth": [
+   "how do I find out how much sod i need",
+   "how to sell a timeshare yourself"
+  ],
+  "raw_output": "how do I find out how much sod I need\nhow do I sell a timeshare myself",
+  "parts": [
+   "how do I find out how much sod I need",
+   "how do I sell a timeshare myself"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "youtube how to make lemon grass tea? what would hydrocortisone capsules be used for?",
+  "truth": [
+   "youtube how to make lemon grass tea",
+   "what would hydrocortisone capsules be used for"
+  ],
+  "raw_output": "how do I make lemon grass tea?\nWhat are hydrocortisone capsules typically used for?",
+  "parts": [
+   "how do I make lemon grass tea?",
+   "What are hydrocortisone capsules typically used for?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to slow and tender cook a chuck roast in the oven; how tocook a rump roast",
+  "truth": [
+   "how to slow and tender cook a chuck roast in the oven",
+   "how tocook a rump roast"
+  ],
+  "raw_output": "how to slow and tender cook a chuck roast in the oven\nhow to cook a rump roast",
+  "parts": [
+   "how to slow and tender cook a chuck roast in the oven",
+   "how to cook a rump roast"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "carry on cast still alive Also, what is professional job skills",
+  "truth": [
+   "carry on cast still alive",
+   "what is professional job skills"
+  ],
+  "raw_output": "is \"carry on cast\" still active?  \nWhat are some examples of professional job skills?",
+  "parts": [
+   "is \"carry on cast\" still active?",
+   "What are some examples of professional job skills?"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "munchkin song lyrics merry old land of oz and advantages of using nuclear energy",
+  "truth": [
+   "munchkin song lyrics merry old land of oz",
+   "advantages of using nuclear energy"
+  ],
+  "raw_output": "munchkin song lyrics \"Merry Old Land of Oz\"\nadvantages of using nuclear energy",
+  "parts": [
+   "munchkin song lyrics \"Merry Old Land of Oz",
+   "advantages of using nuclear energy"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to calculate salary hike? accounts receivable vs accounts payable?",
+  "truth": [
+   "how to calculate salary hike",
+   "accounts receivable vs accounts payable"
+  ],
+  "raw_output": "how do I calculate a salary hike?\nWhat are the differences between Accounts Receivable (AR) and Accounts Payable (AP)?",
+  "parts": [
+   "how do I calculate a salary hike?",
+   "What are the differences between Accounts Receivable (AR) and Accounts Payable (AP)?"
+  ],
+  "correct": true,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to cut floor moulding; how long do you have to keep income tax record",
+  "truth": [
+   "how to cut floor moulding",
+   "how long do you have to keep income tax record"
+  ],
+  "raw_output": "how to cut floor moulding\nhow long do you have to keep income tax records",
+  "parts": [
+   "how to cut floor moulding",
+   "how long do you have to keep income tax records"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to remove laminate countertops without damaging cabinets",
+  "truth": [
+   "how to remove laminate countertops without damaging cabinets"
+  ],
+  "raw_output": "how do I remove laminate countertops without damaging cabinets?",
+  "parts": [
+   "how to remove laminate countertops without damaging cabinets"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how do you set up signatures in outloook",
+  "truth": [
+   "how do you set up signatures in outloook"
+  ],
+  "raw_output": "how do you set up signatures in outlook",
+  "parts": [
+   "how do you set up signatures in outloook"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "do not turn off target tizen",
+  "truth": [
+   "do not turn off target tizen"
+  ],
+  "raw_output": "do not turn off target tizen",
+  "parts": [
+   "do not turn off target tizen"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "differences between defined benefit and defined contribution retirement plans",
+  "truth": [
+   "differences between defined benefit and defined contribution retirement plans"
+  ],
+  "raw_output": "differences between defined benefit and defined contribution retirement plans",
+  "parts": [
+   "differences between defined benefit and defined contribution retirement plans"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to install grab bar shower",
+  "truth": [
+   "how to install grab bar shower"
+  ],
+  "raw_output": "how do I install a grab bar for a shower?",
+  "parts": [
+   "how to install grab bar shower"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to cook a duck in the oven",
+  "truth": [
+   "how to cook a duck in the oven"
+  ],
+  "raw_output": "how do you cook a duck in the oven",
+  "parts": [
+   "how to cook a duck in the oven"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "how to defend a castle",
+  "truth": [
+   "how to defend a castle"
+  ],
+  "raw_output": "how do you build a castle?\nhow do you protect your castle?",
+  "parts": [
+   "how to defend a castle"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "removing the sim card from a galaxy s4",
+  "truth": [
+   "removing the sim card from a galaxy s4"
+  ],
+  "raw_output": "How do I remove the SIM card from a Galaxy S4?",
+  "parts": [
+   "removing the sim card from a galaxy s4"
+  ],
+  "correct": true,
+  "correct_guard_v1": true,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "medicare claim number a and t",
+  "truth": [
+   "medicare claim number a and t"
+  ],
+  "raw_output": "medicare claim number A\nmedicare claim number T",
+  "parts": [
+   "medicare claim number A",
+   "medicare claim number T"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ },
+ {
+  "version": "v2",
+  "question": "what are some physical and chemical properties of magnesium and calcium",
+  "truth": [
+   "what are some physical and chemical properties of magnesium and calcium"
+  ],
+  "raw_output": "physical and chemical properties of magnesium\nphysical and chemical properties of calcium",
+  "parts": [
+   "physical and chemical properties of magnesium",
+   "physical and chemical properties of calcium"
+  ],
+  "correct": false,
+  "correct_guard_v1": false,
+  "format_violation": false
+ }
+]

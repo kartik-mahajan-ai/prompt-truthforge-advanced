@@ -1,0 +1,16 @@
+Answer the QUESTION using only the PASSAGES.
+
+PASSAGES:
+{evidence}
+
+QUESTION: {question}
+
+Rules:
+- Answer in your own words in 1 to 3 complete sentences, 60 words at most. Stop after the third sentence.
+- Give the direct answer first. Leave out side details, lists of examples and extra tips.
+- Do NOT copy the passages. Do NOT repeat headings, section numbers or bracketed markers.
+- Use only facts stated in the passages. Add nothing else.
+- If the passages do not answer the question, reply exactly:
+  The documents do not contain this information.
+
+ANSWER (at most 3 sentences):

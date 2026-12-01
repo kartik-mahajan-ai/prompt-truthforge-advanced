@@ -21,6 +21,7 @@ Three invariants worth defending in review:
 
 from __future__ import annotations
 
+import re
 import time
 from dataclasses import dataclass
 from typing import Callable, Optional, Sequence
@@ -451,21 +452,13 @@ class TruthForgeLoop:
         pipeline reports a perfect result while having answered nothing.
         """
         evidence = "\n\n".join(f"[{i + 1}] {p.text}" for i, p in enumerate(passages))
-        prompt = (
-            "Answer the QUESTION using only the PASSAGES.\n\n"
-            f"PASSAGES:\n{evidence}\n\n"
-            f"QUESTION: {question}\n\n"
-            "Rules:\n"
-            "- Answer in your own words, in at most three sentences.\n"
-            "- Do NOT copy the passages. Do NOT repeat headings, section "
-            "numbers or bracketed markers.\n"
-            "- Use only facts stated in the passages. Add nothing else.\n"
-            "- If the passages do not answer the question, reply exactly:\n"
-            "  The documents do not contain this information.\n\n"
-            "ANSWER:"
-        )
-        raw = (self.c.generate_fn(prompt) or "").strip()
-        return _strip_echoed_passages(raw, passages)
+        template = ANSWER_PROMPTS[getattr(self.cfg.loop, "answer_prompt", "v2")]
+        prompt = template.replace("{evidence}", evidence).replace("{question}", question)
+        n = getattr(self.cfg.loop, "answer_max_new_tokens", None)
+        out = self.c.generate_fn(prompt, max_new_tokens=n) if n else self.c.generate_fn(prompt)
+        raw = _strip_echoed_passages((out or "").strip(), passages)
+        k = getattr(self.cfg.loop, "answer_max_sentences", None)
+        return trim_sentences(raw, k) if k else raw
 
     def _apply_abstentions(self, answer: str, claims: Sequence[Claim]) -> str:
         """Render abstained claims, last span first so earlier splices cannot
@@ -535,6 +528,69 @@ def _detector_tokens(claims: Sequence[Claim], passages: Sequence[Passage]) -> in
     """
     evidence = sum(_tok(p.text) for p in passages)
     return sum(_tok(c.text) + evidence for c in claims)
+
+
+# P1 answer prompts. Text identical to prompts/v2/P1_generator.txt (Milestone 2
+# final) and prompts/v3/P1_generator.txt (Milestone 3 final).
+ANSWER_PROMPTS = {
+    "v2": """Answer the QUESTION using only the PASSAGES.
+
+PASSAGES:
+{evidence}
+
+QUESTION: {question}
+
+Rules:
+- Answer in your own words, in at most three sentences.
+- Do NOT copy the passages. Do NOT repeat headings, section numbers or bracketed markers.
+- Use only facts stated in the passages. Add nothing else.
+- If the passages do not answer the question, reply exactly:
+  The documents do not contain this information.
+
+ANSWER:""",
+    "v3": """Answer the QUESTION using only the PASSAGES.
+
+PASSAGES:
+{evidence}
+
+QUESTION: {question}
+
+Rules:
+- Answer in your own words in 1 to 3 complete sentences, 60 words at most. Stop after the third sentence.
+- Give the direct answer first. Leave out side details, lists of examples and extra tips.
+- Do NOT copy the passages. Do NOT repeat headings, section numbers or bracketed markers.
+- Use only facts stated in the passages. Add nothing else.
+- If the passages do not answer the question, reply exactly:
+  The documents do not contain this information.
+
+ANSWER (at most 3 sentences):""",
+}
+
+_SENT_END = re.compile(r"(?<=[.!?])[\"')\]]*\s+(?=[A-Z0-9\"'(])")
+_ENDS = re.compile(r"[.!?][\"')\]]*$")
+_LIST_NUM = re.compile(r"(?:^|\s)(\d{1,2}[.)])$")
+
+
+def trim_sentences(text: str, k: int) -> str:
+    """First `k` complete sentences. A trailing fragment with no end mark (an
+    answer cut off by the token limit) is dropped unless it is all there is."""
+    raw = [s.strip() for s in _SENT_END.split(text.strip()) if s.strip()]
+    # A numbered list ("...: 1. Download it. 2. Click...") puts a bare "1." at
+    # the end of a segment; that number belongs to the next item, not to a
+    # sentence of its own (Milestone 3 test T4).
+    sents: list[str] = []
+    carry = ""
+    for s in raw:
+        s = f"{carry} {s}".strip() if carry else s
+        carry = ""
+        m = _LIST_NUM.search(s)
+        if m:
+            carry, s = m.group(1), s[: m.start()].strip()
+        if s:
+            sents.append(s)
+    if len(sents) > 1 and not _ENDS.search(sents[-1]):
+        sents = sents[:-1]
+    return " ".join(sents[:k])
 
 
 def _strip_echoed_passages(answer: str, passages: Sequence[Passage]) -> str:

@@ -1,0 +1,17 @@
+{
+ "test": "T11",
+ "type": "Invalid",
+ "question": "",
+ "expected": "Error message: a question is required",
+ "settings": {
+  "answer_prompt": "v3",
+  "answer_max_new_tokens": 160,
+  "answer_max_sentences": 3,
+  "detector": "nli_and_minicheck",
+  "decompose": true
+ },
+ "response": {
+  "error": "question is required"
+ },
+ "actual": "ERROR: question is required"
+}

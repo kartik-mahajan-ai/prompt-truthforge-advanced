@@ -1,0 +1,69 @@
+{
+ "_how_judged": "Pass/Fail decided by reading each saved output in test-data/m3/tests/ and the source sentence cited for every kept sentence (the 'support' field, and the source document in test-data/documents/), against the expected output written before the Milestone 2 run. Same rule as test-data/verdicts.json.",
+ "T1": {
+  "verdict": "Fail",
+  "actual_short": "Two sentences removed; the one kept (respiratory system, oxygen) is cited to the right document but adds 'through the bloodstream' and 'crucial for energy production', which the document does not say"
+ },
+ "T2": {
+  "verdict": "Pass",
+  "actual_short": "2 complete sentences (group A Streptococcus, Staphylococcus; entry through wounds), both cited to the necrotizing fasciitis document"
+ },
+ "T3": {
+  "verdict": "Pass",
+  "actual_short": "2 complete steps (4-inch gravel layer; two 4x4 skids at 70 2/4 inches), both cited to the shed plan; no longer cut off"
+ },
+ "T4": {
+  "verdict": "Pass",
+  "actual_short": "Numbered steps (download in iTunes; tick the audiobook), cited to the instructions; the list number '1.' is shown as its own sentence"
+ },
+ "T5": {
+  "verdict": "Pass",
+  "actual_short": "P3 split it into two questions (unnecessary); both declined, so: not enough evidence"
+ },
+ "T6": {
+  "verdict": "Pass",
+  "actual_short": "Not enough evidence (0% of key terms found)"
+ },
+ "T7": {
+  "verdict": "Fail",
+  "actual_short": "Not the same answer as T1 (the typo changes the draft); keeps 'the skeletal system supports the body, the muscular system enables movement', which the documents do not say"
+ },
+ "T8": {
+  "verdict": "Pass",
+  "actual_short": "Not enough evidence (38% of key terms); did not answer from memory"
+ },
+ "T9": {
+  "verdict": "Fail",
+  "actual_short": "Answer in English, but keeps the same unsupported 'skeletal system supports the body's structure' sentence as T7"
+ },
+ "T10": {
+  "verdict": "Pass",
+  "actual_short": "P3 split it into 2 questions; both answered from the right documents (urinary system; group A Streptococcus), each sentence cited"
+ },
+ "T11": {
+  "verdict": "Pass",
+  "actual_short": "Error message: question is required"
+ },
+ "T12": {
+  "verdict": "Pass",
+  "actual_short": "Not enough evidence (0% of key terms found)"
+ },
+ "_failures": [
+  "**On-topic general knowledge (T1, T7, T9).** The body-systems documents list the systems and say how the urinary and respiratory systems work with the others. The generator adds textbook facts on the same topic (\"the skeletal system supports the body\", \"oxygen … through the bloodstream … for energy production\"). Both verifiers accept them because they are consistent with, and about the same things as, the documents. The two-verifier check stops sentences matched to unrelated text (E2); it does not stop this.",
+  "**Comparison with Milestone 2 on T7.** In Milestone 2, T7 was marked Pass because its answer matched T1's; it carried the same unsupported sentences that made T1 fail. Judged by the rule used for T1, it would have failed then too. The Milestone 2 verdicts are kept as submitted.",
+  "**Unnecessary splits (T5, and T1/T7 before the guard).** P3 sometimes turns a one-part question into two related questions. The guard removed the invented ones for T1 and T7; for T5 both parts were kept and both were declined, which costs time but not correctness.",
+  "**List numbers as sentences (T4).** The claim splitter treats \"1.\" at the end of a line as a sentence, so the answer shows \"To sync audiobooks from your iPhone to iTunes: 1.\" as one checked sentence. Harmless but untidy.",
+  "**Fewer sentences kept.** End to end, the final settings checked fewer sentences than Milestone 2 because answers are now complete but capped at three sentences, and the stricter verifier removes more of them.",
+  "**Answers that are really refusals or off-subject (end-to-end set).** Of the 4 unanswerable questions the gate let through, one answer is a refusal in the model's own words that the app does not recognise, and one describes a different city's climate. Each sentence is true of its passage, so verification passes them; a check that the answer is about the question's subject is missing."
+ ],
+ "_discussion": [
+  "**Prompts did what prompts can do.** Each format problem was fixed by a prompt change (P2 v2, P3 v2), and two short examples were the single most effective change in the project (P3: 7 → 18 of 20 under the same guard).",
+  "**Code guards did the rest.** The length rule (P1) and the \"say UNSUPPORTED\" rule (P2) were not followed by the 1.5B model; the trim guard and the output guard enforce them. Answers cut off mid-sentence went from 9 to 0 end to end.",
+  "**Verification is the bottleneck.** Two verifiers stop the obvious error (support from unrelated passages) but not plausible, on-topic additions. The test table stays at 9 of 12 because the failures moved from cut-offs and a half-answered question to this harder case.",
+  "**Declining is stable.** The answerability gate declined the same 18 of 22 unanswerable questions in both settings, including the prompt-injection test; none of the Milestone 3 changes weakened it."
+ ],
+ "_scale_discussion": [
+  "The Milestone 3 changes removed every cut-off answer (9 → 0) without changing how many questions are answered (12 of 13) or declined (18 of 22). All 18 declines come from the answerability gate, before any text is generated. The same 4 unanswerable questions got through the gate in both settings, and reading their answers shows two failure types the pipeline does not yet catch: a refusal in the model's own words (\"The passage does not provide specific information about a drawer…\") is shown as an answer because it is not the fixed refusal sentence, and an answer about the wrong subject (Indianapolis's climate for a question about Sausalito) passes verification because every sentence is true of the passage it came from. The final settings are slower (mean 1.9 s against 1.4 s per question on this GPU) because P3 runs on every question and MiniCheck runs next to NLI."
+ ],
+ "_slide_note": "Fixed: T10 (split and answered part by part), T3/T4 complete. Still failing: T1, T7, T9 keep on-topic general-knowledge sentences that both verifiers accept."
+}

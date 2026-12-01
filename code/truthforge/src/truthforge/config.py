@@ -148,6 +148,16 @@ class LoopConfig:
     # cannot fix could flatter its own faithfulness score, so report which
     # style produced any number you quote.
     abstain_style: str = "message"
+    # Token budget for drafting the answer (P1). None = the generator's own
+    # max_new_tokens (64), which Milestone 2 testing showed cuts answers off
+    # mid-sentence; the Ask feature sets it from the request.
+    answer_max_new_tokens: Optional[int] = None
+    # Which P1 answer prompt drafts the answer: "v2" (Milestone 2) or "v3".
+    answer_prompt: str = "v2"
+    # Keep at most this many complete sentences of the draft and drop a
+    # trailing fragment (None = keep the draft as generated). The 1.5B model
+    # does not reliably obey "at most three sentences" (Milestone 3, E1).
+    answer_max_sentences: Optional[int] = None
 
 
 @dataclass

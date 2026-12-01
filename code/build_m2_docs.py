@@ -1,6 +1,6 @@
 """Build every Milestone 2 deliverable from the saved runs and submit/team_info.json.
 
-    python "Milestone 2/code/build_m2_docs.py"
+    python code/build_m2_docs.py
 
 Writes (all numbers come from test-data/):
   submit/M2_<TeamID>_<Title>.docx        Milestone 2 report, 7 sections in the required order
@@ -386,18 +386,22 @@ def m2_report() -> Path:
 
 
 def abstract_text() -> str:
-    """The authors' 196-word abstract (docs/abstract.txt)."""
+    """The authors' abstract (docs/abstract.txt): Problem, Method, Results, Conclusion paragraphs."""
     return (HERE / "docs" / "abstract.txt").read_text(encoding="utf-8").strip()
 
 
 def add_abstract(d):
-    para(d, "TruthForge: Deciding When Correcting a Hallucination Is Worth It in Retrieval-Augmented Generation",
-         bold=True, size=13, color=ACCENT)
+    para(d, INFO["project_title"], bold=True, size=13, color=ACCENT)
     para(d, " · ".join(f"{m['name']} ({m['enrollment']})" for m in INFO["members"]), size=10)
-    para(d, f"{INFO['team_name']} · SCSE4041 Mini Project, Milestone 2", italic=True, size=9.5)
+    para(d, f"{INFO['team_name']} ({INFO['team_id']}) · SCSE4041 Mini Project, Milestone 2 · Research abstract",
+         italic=True, size=9.5)
     text = abstract_text()
-    para(d, text)
-    para(d, f"({len(text.split())} words)", italic=True, size=9, color=RGBColor(0x5B, 0x66, 0x70))
+    for block in re.split(r"\n\s*\n", text):
+        p = para(d, block.strip())
+        p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+        p.paragraph_format.space_after = Pt(6)
+    n_words = len(text.replace("**", "").split())
+    para(d, f"({n_words} words)", italic=True, size=9, color=RGBColor(0x5B, 0x66, 0x70))
     para(d, "Keywords: retrieval-augmented generation, hallucination detection, prompt engineering, verification, abstention",
          italic=True, size=9.5)
 

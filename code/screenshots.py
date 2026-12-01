@@ -1,6 +1,7 @@
 """Screenshots of real runs in the TruthForge web app (Ask tab), for the test table.
 
-    python "Milestone 2/code/screenshots.py" T1 T5 T8
+    python code/screenshots.py T1 T5 T8
+    python code/screenshots.py --m3 T1 T10   (Milestone 3 runs -> docs/screenshots/m3/)
 
 Starts the app on port 8431, uploads test-data/documents/, then opens
 http://127.0.0.1:8431/?ask=<question>&autorun=1 in headless Edge for each test
@@ -32,7 +33,7 @@ def post(path, body):
         return json.loads(r.read())
 
 
-def main(tests) -> int:
+def main(tests, m3: bool = False) -> int:
     import os
     env = dict(os.environ, PYTHONPATH=str(REPO / "src"))   # run this folder's copy, not an installed one
     server = subprocess.Popen([sys.executable, "-m", "truthforge.ui", "--port", str(PORT)], cwd=REPO, env=env,
@@ -48,10 +49,11 @@ def main(tests) -> int:
             post("/api/docs/upload", {"filename": f.name, "content_b64": base64.b64encode(f.read_bytes()).decode()})
         # warm the models so the screenshot run is not a cold start
         post("/api/ask", {"question": "warm up"})
-        out = HERE / "docs/screenshots"
+        out = HERE / ("docs/screenshots/m3" if m3 else "docs/screenshots")
+        src = HERE / ("test-data/m3/tests" if m3 else "test-data/outputs")
         out.mkdir(parents=True, exist_ok=True)
         for t in tests:
-            q = json.loads((HERE / f"test-data/outputs/{t}.json").read_text(encoding="utf-8"))["question"]
+            q = json.loads((src / f"{t}.json").read_text(encoding="utf-8"))["question"]
             url = f"{BASE}/?ask={urllib.parse.quote(q)}&autorun=1#ask"
             png = out / f"{t}.png"
             subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars",
@@ -65,4 +67,7 @@ def main(tests) -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main(sys.argv[1:] or ["T1", "T5", "T8"]))
+    args = sys.argv[1:]
+    m3 = "--m3" in args
+    args = [a for a in args if a != "--m3"]
+    raise SystemExit(main(args or ["T1", "T5", "T8"], m3))

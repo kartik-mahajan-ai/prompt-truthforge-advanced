@@ -436,6 +436,22 @@ def build_detector(cfg, calibrate: bool = True, **kwargs) -> Detector:
         from .ensemble import build_ensemble
 
         base = build_ensemble(cfg)
+    elif name == "nli_and_minicheck":
+        # Each member carries its own calibration; the pair is not re-calibrated.
+        import copy
+
+        from .agreement import AgreementDetector, default_minicheck_calibration
+
+        c_nli = copy.deepcopy(cfg)
+        c_nli.detector.name = "nli"
+        c_mc = copy.deepcopy(cfg)
+        c_mc.detector.name = "minicheck"
+        if not getattr(c_mc.detector, "calibration_path", None):
+            c_mc.detector.calibration_path = default_minicheck_calibration()
+        return AgreementDetector(
+            [build_detector(c_nli, calibrate=False), build_detector(c_mc)],
+            flag_threshold=0.5,
+        )
     else:
         raise ValueError(f"unknown detector: {name!r}")
 

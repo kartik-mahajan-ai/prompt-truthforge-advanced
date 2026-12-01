@@ -157,7 +157,7 @@ class Registry:
             # 0.5, so uncalibrated it marks everything "supported" and the
             # demo looks broken. Once a scaler is fitted on RAGTruth,
             # MiniCheck becomes the sensible default.
-            "available_detectors": ["nli", "minicheck", "lexical"],
+            "available_detectors": ["nli_and_minicheck", "nli", "minicheck", "lexical"],
             "available_routers": ["rule", "always_correct", "noop"],
             "available_generators": ["local", "echo"],
         }
@@ -169,6 +169,38 @@ class Registry:
 # --------------------------------------------------------------------------
 # API handlers
 # --------------------------------------------------------------------------
+
+
+
+def _merge_parts(question: str, parts: list, raw: str, results: list) -> dict:
+    """One response for a question answered part by part (P3)."""
+    lines = []
+    for p, r in zip(parts, results):
+        lines.append(r["answer"] if not r["insufficient_evidence"]
+                     else f'Not enough evidence in the documents for: "{p}"')
+    insufficient = all(r["insufficient_evidence"] for r in results)
+    claims, verdicts, decisions, sources, support = [], [], [], [], {}
+    for r in results:
+        claims += r.get("claims", []); verdicts += r.get("verdicts", [])
+        decisions += r.get("decisions", []); sources += r.get("sources", [])
+        support.update(r.get("support", {}))
+    return {
+        "question": question,
+        "answer": None if insufficient else "\n\n".join(lines),
+        "insufficient_evidence": insufficient,
+        "message": "Not enough evidence in the uploaded documents to answer this." if insufficient else None,
+        "refused_by": results[0].get("refused_by") if insufficient else None,
+        "decomposed_into": parts,
+        "decompose_raw": raw,
+        "parts": results,
+        "draft": "\n\n".join(r.get("draft") or "" for r in results),
+        "n_claims": sum(r.get("n_claims", 0) for r in results),
+        "n_dropped": sum(r.get("n_dropped", 0) for r in results),
+        "sources": sources, "support": support, "claims": claims,
+        "verdicts": verdicts, "decisions": decisions,
+        "warnings": [w for r in results for w in r.get("warnings", [])],
+        "seconds": round(sum(r.get("seconds", 0) for r in results), 2),
+    }
 
 
 class Api:
@@ -285,7 +317,7 @@ class Api:
             rewriter = Rewriter(generate_fn, abstain_message=cfg.loop.abstain_message)
 
             contradiction_fn = None
-            if detector_name in ("minicheck", "nli", "ensemble"):
+            if detector_name in ("minicheck", "nli", "ensemble", "nli_and_minicheck"):
                 try:
                     contradiction_fn = self.reg.contradiction_analyzer().score
                 except Exception as exc:  # noqa: BLE001
@@ -352,7 +384,7 @@ class Api:
         for claim in turn.claims:
             out[claim.claim_id] = {"coverage": round(coverage(claim.text, passages), 3)}
 
-        if detector_name in ("nli", "ensemble", "minicheck"):
+        if detector_name in ("nli", "ensemble", "minicheck", "nli_and_minicheck"):
             try:
                 from ..detect.nli import ContradictionAnalyzer, NLIDetector
 
@@ -446,8 +478,24 @@ class Api:
 
         question = body["question"].strip()
 
+        # P3: answer each part of a multi-part question on its own, so a
+        # second part gets its own retrieval, verification and refusal.
+        if body.get("decompose", True):
+            from ..decompose import decompose
+
+            with _INFER_LOCK:
+                parts, raw = decompose(question, self.reg.generator(body.get("generator", "local")))
+            sub = {**body, "decompose": False}   # parts are never split again
+            if len(parts) > 1:
+                return _merge_parts(question, parts, raw,
+                                    [self.ask(query, {**sub, "question": p}) for p in parts])
+            out = self.ask(query, sub)
+            out["decomposed_into"], out["decompose_raw"] = None, raw
+            return out
+
         cfg = Config()
-        cfg.detector.name = body.get("detector", "nli")
+        # Milestone 3 default: keep a sentence only when NLI and MiniCheck agree.
+        cfg.detector.name = body.get("detector", "nli_and_minicheck")
         cfg.detector.device = self.reg.device
         cfg.router.name = body.get("router", "rule")
         cfg.loop.max_iterations = int(body.get("max_iterations", 1))
@@ -456,6 +504,12 @@ class Api:
         # question, and a sentence the documents do not support should not
         # appear in the answer at all.
         cfg.loop.abstain_style = "remove"
+        # Milestone 3 defaults for drafting the answer (P1 v3, 160 tokens, at
+        # most 3 complete sentences). Pass answer_prompt="v2",
+        # answer_max_new_tokens=0, answer_max_sentences=0 for Milestone 2.
+        cfg.loop.answer_prompt = str(body.get("answer_prompt", "v3"))
+        cfg.loop.answer_max_sentences = int(body.get("answer_max_sentences", 3)) or None
+        cfg.loop.answer_max_new_tokens = int(body.get("answer_max_new_tokens", 160)) or None
 
         # Turn on the question-level gate. This IS the "say so when the answer
         # is not in the documents" behaviour, and claim-level checking alone
@@ -484,7 +538,7 @@ class Api:
             generate_fn = self.reg.generator(body.get("generator", "local"))
 
             contradiction_fn = None
-            if cfg.detector.name in ("minicheck", "nli", "ensemble"):
+            if cfg.detector.name in ("minicheck", "nli", "ensemble", "nli_and_minicheck"):
                 try:
                     contradiction_fn = self.reg.contradiction_analyzer().score
                 except Exception as exc:  # noqa: BLE001
@@ -615,7 +669,7 @@ class Api:
             return out
 
         details = None
-        if detector_name in ("nli", "ensemble", "minicheck"):
+        if detector_name in ("nli", "ensemble", "minicheck", "nli_and_minicheck"):
             try:
                 from ..detect.nli import NLIDetector
 

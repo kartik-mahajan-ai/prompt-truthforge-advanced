@@ -40,6 +40,21 @@ _CONTRA_NAMES = {"contradiction", "contra", "label_2"}
 _SENT_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9])")
 
 
+def _content_words(text: str) -> set[str]:
+    """Words of 4+ letters, crudely singularised, minus common function words,
+    for citation matching."""
+    return {w[:-1] if w.endswith("s") else w for w in re.findall(r"[a-z0-9]{4,}", text.lower())
+            if w not in _FUNCTION_WORDS}
+
+
+_FUNCTION_WORDS = {
+    "that", "this", "these", "those", "them", "they", "their", "there", "then", "than", "with", "from",
+    "into", "onto", "over", "under", "about", "also", "such", "some", "more", "most", "other", "others",
+    "each", "every", "both", "very", "will", "would", "could", "should", "must", "have", "having", "were",
+    "what", "when", "where", "which", "while", "your", "yours", "only", "just", "like", "make", "made",
+}
+
+
 def _sentences(text: str, min_chars: int = 20) -> list[str]:
     """Split a premise into sentences, honouring line breaks as well.
 
@@ -296,12 +311,25 @@ class NLIDetector(Detector):
             # a wall of text when one line actually carries the fact. Among
             # premises that entail about as well as the best, take the
             # shortest.
-            top = row[best_e].entailment
+            # Only premises that share content words with the claim can be
+            # shown as its source. NLI alone happily "entails" a general
+            # statement from an unrelated sentence (Milestone 3 tests: a shed-
+            # building sentence cited to a passage about amino acids), and a
+            # citation the reader can see is wrong destroys the point of
+            # showing one. Falls back to all premises when none overlap.
+            cw = _content_words(claims[i].text)
+            overlap = [len(cw & _content_words(premises[j])) for j in range(n)]
+            pool = [j for j in range(n) if overlap[j] >= min(2, len(cw))]
+            if not pool:   # nothing overlaps enough: take the most-overlapping premises
+                most = max(overlap)
+                pool = [j for j in range(n) if overlap[j] == most] if most else list(range(n))
+            best_p = max(pool, key=lambda j: row[j].entailment)
+            top = row[best_p].entailment
             close = [
-                j for j in range(n)
+                j for j in pool
                 if row[j].entailment >= top - self.specificity_margin
             ]
-            cite = min(close, key=lambda j: len(premises[j])) if close else best_e
+            cite = min(close, key=lambda j: len(premises[j])) if close else best_p
 
             out.append(
                 {
